@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>Agrofin - Categorías de Movimiento</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h2>Registrar Categoría de Movimiento</h2>
+        <form action="CategoriaMovimientoServlet" method="POST">
+            <label>Nombre:</label><br>
+            <input type="text" name="nombre" required><br><br>
+
+            <label>Tipo:</label><br>
+            <select name="tipo" required>
+                <option value="Ingreso">Ingreso</option>
+                <option value="Egreso">Egreso</option>
+            </select><br><br>
+
+            <label>Descripción:</label><br>
+            <input type="text" name="descripcion" required><br><br>
+
+            <label>Estado:</label><br>
+            <select name="estado" required>
+                <option value="Activo">Activo</option>
+                <option value="Inactivo">Inactivo</option>
+            </select><br><br>
+
+            <button type="submit">Guardar Categoría</button>
+        </form>
+        <br>
+        <a href="CategoriaMovimientoServlet">Ver listado de categorías</a>
+    </body>
+</html>
